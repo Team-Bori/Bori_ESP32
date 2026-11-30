@@ -26,6 +26,8 @@
 ### 3. models
 모델별 폴더(`manifest.json`, 패키지 `default_model.bin`, 예제 테스트 파일 `test_data.npz`, README)와
 전체 목록 `catalog.json` (`pc/build_catalog.py`로 생성).
+BTF1 모델 폴더에는 행보관 배포용 `bori.yaml`이 있다. 서버에는 모델을 폴더 링크
+(`https://github.com/Team-Bori/Bori_ESP32/tree/main/models/<id>`)로 등록한다. `mlp`(MLP1)는 배포 대상이 아니다.
 
 ### 4. pc
 모델 학습·변환·패키징 도구. `bori_package.py`(BTF1 패키지 build/inspect/validate/check),

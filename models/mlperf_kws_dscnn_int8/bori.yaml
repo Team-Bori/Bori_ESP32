@@ -1,0 +1,4 @@
+# 행보관 배포 설정 (L1↔L2 규격 §6). 경로는 이 파일이 있는 폴더 기준.
+# 모델 링크: https://github.com/Team-Bori/Bori_ESP32/tree/main/models/<이 폴더>
+format: tflite-micro
+firmware: default_model.bin   # BTF1 패키지. tflm_runtime 펌웨어 보드의 모델 파티션(0x200000)에 쓴다
